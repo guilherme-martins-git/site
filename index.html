@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SANFERTECH</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css?v=20251021c">
+</head>
+<body>
+
+    <header class="top-header">
+        <div class="header-top">
+            <div class="contact-info">
+                <span>📞 SP: (17) 98817-7764</span>
+                <span>💬 WhatsApp: (17) 98817-7764</span>
+                <span>✉️ contato@sanfertech.com.br</span>
+            </div>
+        </div>
+        <div class="header-main">
+            <div class="logo">
+                <img src="imagens/logo.png" alt="Logo SANFERTECH">
+            </div>
+
+            <!-- Barra de pesquisa -->
+            <div id="divBusca">
+                <input type="text"  id="txtBusca" placeholder= " Buscar..." />
+                <button id="btnBusca">🔍</button>  
+            </div>
+
+
+            <div class="menu-right">
+                <div class="icons">
+                    <a href="#"><i class="fas fa-user"></i></a>
+                    <a href="#"><i class="fas fa-shopping-cart"></i></a>
+                </div>
+                <div class="menu-toggle" id="mobile-menu">
+                    <i class="fas fa-bars"></i>
+                </div>
+            </div>
+        </div>
+        <nav class="nav-bar">
+            <ul class="nav-list">
+                <li><a href="#home">Início</a></li>
+                <li><a href="#produtos">Produtos</a></li>
+                <li><a href="#leitores">Leitores</a></li>
+                <li><a href="#bobinas">Bobinas</a></li>
+                <li><a href="#impressoras">Impressoras</a></li>
+                <li><a href="#contato">Contato</a></li>
+            </ul>
+        </nav>
+    </header>
+    <section id="produtos"  class="produtos">
+        <h2>Nossos Produtos</h2>
+        <div class="carousel-container">
+            <button class="carousel-btn prev">‹</button>
+            <div class="carousel">
+                <div class="card">
+                    <img src="imagens/impressora desktop ZD220.jpg" alt="Impressora X500">
+                    <h3>Impressora desktop ZD220</h3>
+                    <p>Compacta, rápida e ideal para pontos de venda.</p>
+                    <button onclick="verDetalhes('impressora-zd220')">Ver Detalhes</button>
+                </div>
+                <div class="card">
+                    <img src="imagens/ZT231.jpg" alt="Impressora Industrial Zebra ZT231">
+                    <h3>Impressora Industrial Zebra ZT231</h3>
+                    <p>Impressão industrial de 4 polegadas com tela touch colorida.</p>
+                    <button onclick="verDetalhes('impressora-zebra-zt231')">Ver Detalhes</button>
+                </div>
+                <div class="card">
+                    <img src="imagens/111839-18175541.jpg" alt="Leitor de Código de Barras">
+                    <h3>Leitor de Código de Barras</h3>
+                    <p>Alta precisão e velocidade.</p>
+                    <button onclick="verDetalhes('leitor-codigo-barras')">Ver Detalhes</button>
+                </div>
+                <div class="card">
+                    <img src="imagens/png-transparent-inkjet-printing-laser-printing-paper-printer-thermal-printing-barcode-printer-electronic-device-barcode-thermal-printing.png"
+                        alt="Gaveta de Dinheiro">
+                    <h3>Gaveta de Dinheiro Automática</h3>
+                    <p>Segura e de fácil integração.</p>
+                    <button onclick="verDetalhes('gaveta-dinheiro-automatica')">Ver Detalhes</button>
+                </div>
+
+                <div class="card">
+                    <img src="imagens/png-transparent-point-of-sale-printer-thermal-printing-epson-tm-t20ii-printer-electronics-retail-electronic-device.png"
+                        alt="Display Touch">
+                    <h3>Display Touch</h3>
+                    <p>Interface moderna para seu cliente.</p>
+                    <button onclick="verDetalhes('display-touch')">Ver Detalhes</button>
+                </div>
+                <div class="card">
+                    <img src="imagens/pokemon_PNG111.png" alt="Suprimento Adicional">
+                    <h3>Suprimento Adicional 1</h3>
+                    <p>Alta qualidade e durabilidade.</p>
+                    <button onclick="verDetalhes('suprimento-adicional-1')">Ver Detalhes</button>
+                </div>
+                <div class="card">
+                    <img src="imagens/Impressora-termica-Nao-Fiscal-Bematech-1-1-788x689.webp"
+                        alt="Suprimento Adicional">
+                    <h3>Suprimento Adicional 2</h3>
+                    <p>Alta qualidade e durabilidade.</p>
+                    <button onclick="verDetalhes('suprimento-adicional-2')">Ver Detalhes</button>
+                </div>
+                <div class="card">
+                    <img src="imagens/Impressora-termica-Nao-Fiscal-Bematech-1-1-788x689.webp"
+                        alt="Suprimento Adicional">
+                    <h3>Suprimento Adicional 3</h3>
+                    <p>Alta qualidade e durabilidade.</p>
+                    <button onclick="verDetalhes('suprimento-adicional-3')">Ver Detalhes</button>
+                </div>
+                <div class="card">
+                    <img src="imagens/Impressora-termica-Nao-Fiscal-Bematech-1-1-788x689.webp"
+                        alt="Suprimento Adicional">
+                    <h3>Suprimento Adicional 4</h3>
+                    <p>Alta qualidade e durabilidade.</p>
+                    <button onclick="verDetalhes('suprimento-adicional-4')">Ver Detalhes</button>
+                </div>
+            </div>
+            <button class="carousel-btn next">›</button>
+        </div>
+    </section>
+
+    <section id="leitores" class="lista-produtos">
+        <h2>Leitor de Código de Barras</h2>
+        <div class="produtos-grid">
+            <div class="item">
+                <img src="imagens/009205_9974.jpg" alt="Produto 1">
+                <h3>Impressora Térmica X500</h3>
+                <p>Compacta e rápida.</p>
+                <button onclick="verDetalhes('impressora-termica-x500')">Ver Detalhes</button>
+            </div>
+            <div class="item">
+                <img src="imagens/009205_9974.jpg" alt="Produto 2">
+                <h3>Bobinas Térmicas 80mm</h3>
+                <p>Pacote com 10 unidades.</p>
+                <button onclick="verDetalhes('bobinas-termicas-80mm')">Ver Detalhes</button>
+            </div>
+            <div class="item">
+                <img src="imagens/009205_9974.jpg" alt="Produto 3">
+                <h3>Leitor de Código de Barras</h3>
+                <p>Alta precisão.</p>
+                <button onclick="verDetalhes('leitor-codigo-barras')">Ver Detalhes</button>
+            </div>
+            <div class="item">
+                <img src="imagens/psyduck.jpeg" alt="Produto 4">
+                <h3>Gaveta de Dinheiro</h3>
+                <p>Segura e prática.</p>
+                <button onclick="verDetalhes('gaveta-dinheiro-automatica')">Ver Detalhes</button>
+            </div>
+
+            <div class="item">
+                <img src="imagens/009205_9974.jpg" alt="Produto 1">
+                <h3>Impressora Térmica X500</h3>
+                <p>Compacta e rápida.</p>
+                <button onclick="verDetalhes('impressora-termica-x500')">Ver Detalhes</button>
+            </div>
+            <div class="item">
+                <img src="imagens/009205_9974.jpg" alt="Produto 2">
+                <h3>Bobinas Térmicas 80mm</h3>
+                <p>Pacote com 10 unidades.</p>
+                <button onclick="verDetalhes('bobinas-termicas-80mm')">Ver Detalhes</button>
+            </div>
+            <div class="item">
+                <img src="imagens/009205_9974.jpg" alt="Produto 3">
+                <h3>Leitor de Código de Barras</h3>
+                <p>Alta precisão.</p>
+                <button onclick="verDetalhes('leitor-codigo-barras')">Ver Detalhes</button>
+            </div>
+            <div class="item">
+                <img src="imagens/009205_9974.jpg" alt="Produto 4">
+                <h3>Gaveta de Dinheiro</h3>
+                <p>Segura e prática.</p>
+                <button onclick="verDetalhes('gaveta-dinheiro-automatica')">Ver Detalhes</button>
+            </div>
+        </div>
+    </section>
+
+    <section id="bobinas" class="hero-banner-meio">
+        <div class="hero-content">
+            <h2 class="hero-title">OFERTA IMPERDÍVEL!</h2>
+            <p class="hero-text">Bobinas térmicas de alta qualidade com 20% OFF na compra de 10 unidades. Aproveite já!
+            </p>
+            <a href="https://wa.me/5517988177764?text=Olá! Tenho%20interesse%20na%20oferta%20de%20bobinas%20térmicas%2020%%20OFF"
+                target="_blank" class="hero-button">COMPRAR COM DESCONTO</a>
+        </div>
+        <div class="hero-image-container">
+            <img src="imagens/009205_9974.jpg" alt="Bobinas Térmicas em Oferta" class="hero-product-image">
+        </div>
+    </section>
+
+    <section id="impressoras" class="lista-produtos">
+        <h2>Impressoras De Etiquetas</h2>
+        <div class="produtos-grid">
+            <div class="item">
+                <img src="imagens/Impressora-termica-Nao-Fiscal-Bematech-1-1-788x689.webp" alt="Produto 1">
+                <h3>Impressora Térmica X500</h3>
+                <p>Compacta e rápida.</p>
+                <button onclick="verDetalhes('impressora-termica-x500')">Ver Detalhes</button>
+            </div>
+            <div class="item">
+                <img src="imagens/Impressora-termica-Nao-Fiscal-Bematech-1-1-788x689.webp" alt="Produto 2">
+                <h3>Bobinas Térmicas 80mm</h3>
+                <p>Pacote com 10 unidades.</p>
+                <button onclick="verDetalhes('bobinas-termicas-80mm')">Ver Detalhes</button>
+            </div>
+            <div class="item">
+                <img src="imagens/Impressora-termica-Nao-Fiscal-Bematech-1-1-788x689.webp" alt="Produto 3">
+                <h3>Leitor de Código de Barras</h3>
+                <p>Alta precisão.</p>
+                <button onclick="verDetalhes('leitor-codigo-barras')">Ver Detalhes</button>
+            </div>
+            <div class="item">
+                <img src="imagens/Impressora-termica-Nao-Fiscal-Bematech-1-1-788x689.webp" alt="Produto 4">
+                <h3>Gaveta de Dinheiro</h3>
+                <p>Segura e prática.</p>
+                <button onclick="verDetalhes('gaveta-dinheiro-automatica')">Ver Detalhes</button>
+            </div>
+
+            <div class="item">
+                <img src="imagens/Impressora-termica-Nao-Fiscal-Bematech-1-1-788x689.webp" alt="Produto 1">
+                <h3>Impressora Térmica X500</h3>
+                <p>Compacta e rápida.</p>
+                <button onclick="verDetalhes('impressora-termica-x500')">Ver Detalhes</button>
+            </div>
+            <div class="item">
+                <img src="imagens/Impressora-termica-Nao-Fiscal-Bematech-1-1-788x689.webp" alt="Produto 2">
+                <h3>Bobinas Térmicas 80mm</h3>
+                <p>Pacote com 10 unidades.</p>
+                <button onclick="verDetalhes('bobinas-termicas-80mm')">Ver Detalhes</button>
+            </div>
+            <div class="item">
+                <img src="imagens/Impressora-termica-Nao-Fiscal-Bematech-1-1-788x689.webp" alt="Produto 3">
+                <h3>Leitor de Código de Barras</h3>
+                <p>Alta precisão.</p>
+                <button onclick="verDetalhes('leitor-codigo-barras')">Ver Detalhes</button>
+            </div>
+            <div class="item">
+                <img src="imagens/Impressora-termica-Nao-Fiscal-Bematech-1-1-788x689.webp" alt="Produto 4">
+                <h3>Gaveta de Dinheiro</h3>
+                <p>Segura e prática.</p>
+                <button onclick="verDetalhes('gaveta-dinheiro-automatica')">Ver Detalhes</button>
+            </div>
+        </div>
+    </section>
+
+    <h2>As Melhores Marcas do Mercado</h2>
+<!-- ==========================Parte das marcas -->
+    <section class="marca">
+        
+        <div class="item-marca">
+            <img src="imagens/imagens marcas/epson.jpg" alt="epsonMarca">
+        </div>
+
+        <div class="item-marca">
+            <img src="imagens/imagens marcas/logitech.jpg" alt="epsonMarca">
+        </div>
+
+        <div class="item-marca">
+            <img src="imagens/imagens marcas/zebra.jpg" alt="epsonMarca">
+        </div>
+
+        <div class="item-marca">
+            <img src="imagens/imagens marcas/brother.jpg" alt="epsonMarca">
+        </div>
+
+        <div class="item-marca">
+            <img src="imagens/imagens marcas/hp.jpg" alt="epsonMarca">
+        </div>
+
+        <div class="item-marca">
+            <img src="imagens/imagens marcas/samsung.jpg" alt="epsonMarca">
+        </div>
+
+        <div class="item-marca">
+            <img src="imagens/imagens marcas/ubiquiti.jpg" alt="epsonMarca">
+        </div>
+
+        <div class="item-marca">
+            <img src="imagens/imagens marcas/lg.jpg" alt="epsonMarca">
+        </div>
+
+    </section>
+
+    <section id="contato" class="sobre">
+    </section>
+    <footer id="contato">
+        <p>© 2025 SANFERTECH — Todos os direitos reservados.</p>
+        <p><a href="https://wa.me/5517988177764" target="_blank">WhatsApp</a></p>
+    </footer>
+    <a href="https://wa.me/5517988177764" class="whatsapp-float" target="_blank"><i class="fab fa-whatsapp"></i></a>
+    <script src="script.js"></script>
+
+    <h6>Desenvolvido por GuiNetto</h6>
+         <h5><a href="https://www.youtube.com/watch?v=pQto8npSUC0&list=RDpQto8npSUC0&start_radio=1" target="_blank">www.guinetto.com.br</a></h5>
+
+    
+</body>
+
+</html>

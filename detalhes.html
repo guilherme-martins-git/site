@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title id="product-title">Detalhes do Produto | SanferTech</title>
+    
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <link rel="stylesheet" href="style.css"> 
+
+    <style>
+        /* Estilos específicos para a página de detalhes (mantidos aqui para simplicidade) */
+        .detalhes-produto-container {
+            display: flex;
+            max-width: 1480px; 
+            margin: 50px auto;
+            padding: 30px;
+            gap: 40px;
+            background: white;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+            border-radius: 8px;
+        }
+        .imagem-area {
+            flex: 1;
+            padding: 20px;
+            text-align: center;
+        }
+        .imagem-area img {
+            max-width: 100%;
+            height: auto;
+            max-height: 400px;
+            object-fit: contain;
+            transition: transform 0.3s ease;
+        }
+        .info-area {
+            flex: 1.5;
+            padding: 20px;
+        }
+        .info-area h1 {
+            color: #007bff;
+            font-size: 2.5rem;
+            margin-bottom: 10px;
+            border-bottom: 3px solid #f0f5ff;
+            padding-bottom: 5px;
+        }
+        .info-area h3 {
+            color: #333;
+            margin-top: 25px;
+            margin-bottom: 10px;
+            font-size: 1.4rem;
+        }
+        .info-area p {
+            line-height: 1.6;
+            margin-bottom: 20px;
+            color: #555;
+        }
+        .info-area ul {
+            list-style: none;
+            padding: 0;
+            margin-bottom: 30px;
+        }
+        .info-area ul li {
+            font-size: 1rem;
+            padding: 10px 15px;
+            margin-bottom: 8px;
+            background: #f8fbff;
+            border-left: 5px solid #007bff;
+            border-radius: 4px;
+        }
+        .whatsapp-button-detail {
+            display: inline-flex;
+            align-items: center;
+            background-color: #25d366; 
+            color: white;
+            padding: 15px 30px;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: 700;
+            font-size: 1.1rem;
+            transition: background-color 0.3s, transform 0.3s;
+        }
+        .whatsapp-button-detail i {
+            margin-right: 10px;
+            font-size: 1.4rem;
+        }
+        .whatsapp-button-detail:hover {
+            background-color: #128c7e;
+            transform: translateY(-2px);
+        }
+
+        /* Responsividade Detalhes */
+        @media (max-width: 992px) {
+            .detalhes-produto-container {
+                flex-direction: column;
+                margin: 30px 20px;
+                padding: 20px;
+            }
+            .info-area {
+                padding: 10px;
+            }
+            .imagem-area {
+                order: -1;
+            }
+        }
+    </style>
+</head>
+<body>
+    
+<header class="top-header">
+    <div class="header-top">
+        <div class="contact-info">
+            <span>📞 SP: (17) 98817-7764</span>
+            <span>💬 WhatsApp: (17) 98817-7764</span>
+            <span>✉️ contato@sanfertech.com.br</span>
+        </div>
+    </div>
+    <div class="header-main">
+      <div class="logo">
+        <img src="imagens/logo.png" alt="Logo SANFERTECH">
+    </div>
+        <div class="menu-right">
+            <div class="icons">
+                <a href="#"><i class="fas fa-user"></i></a>
+                <a href="#"><i class="fas fa-shopping-cart"></i></a>
+            </div>
+            <div class="menu-toggle" id="mobile-menu">
+                <i class="fas fa-bars"></i>
+            </div>
+        </div>
+    </div>
+    <nav class="nav-bar">
+        <ul class="nav-list">
+            <li><a href="index.html#home">Início</a></li>
+            <li><a href="index.html#produtos">Produtos</a></li>
+            <li><a href="index.html#leitores">Leitores</a></li>
+            <li><a href="index.html#bobinas">Bobinas</a></li>
+            <li><a href="index.html#impressoras">Impressoras</a></li>
+            <!-- <li><a href="index.html#suprimentos">Suprimentos</a></li> -->
+            <li><a href="index.html#contato">Contato</a></li>
+        </ul>
+    </nav>
+</header>
+
+<div class="detalhes-produto-container">
+    <div class="imagem-area">
+        <img id="detail-image" src="" alt="Imagem do Produto">
+    </div>
+    <div class="info-area">
+        <h1 id="detail-name">Carregando...</h1>
+        <p id="detail-description"></p>
+        <h3>Especificações do Produto:</h3>
+        <ul id="detail-features">
+            <li>Carregando características...</li>
+        </ul>
+        <a id="whatsapp-link" href="#" target="_blank" class="whatsapp-button-detail">
+            <i class="fab fa-whatsapp"></i> Fale com o vendedor
+        </a>
+    </div>
+</div>
+
+<section class="sobre">
+    </section>
+<footer id="contato">
+    <p>© 2025 SANFERTECH — Todos os direitos reservados.</p>
+    <p><a href="https://wa.me/5517988177764" target="_blank">WhatsApp</a></p>
+</footer>
+
+<a href="https://wa.me/5517988177764" class="whatsapp-float" target="_blank"><i class="fab fa-whatsapp"></i></a>
+
+<script src="script.js"></script>
+<script>
+    // Esta linha chama a função do script.js para carregar os detalhes do produto
+    document.addEventListener('DOMContentLoaded', loadProductDetails);
+</script>
+</body>
+</html>

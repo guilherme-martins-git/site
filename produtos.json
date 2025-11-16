@@ -1,0 +1,52 @@
+[
+    {
+        "id": "impressora-zd220",
+        "nome": "Impressora Desktop Zebra ZD220",
+        "descricaoCompleta": "A impressora desktop ZD220 está disponível nos modelos de impressão térmica direta e por transferência térmica. Construída com a qualidade Zebra, ela oferece operação confiável a um preço acessível, contando com o suporte e o serviço da Zebra.",
+        "imagem": "imagens/Impressora desktop ZD220.jpg",
+        "caracteristicas": [
+            "Marca: Zebra",
+            "Disponível em dois modelos: Térmica Direta e Transferência Térmica",
+            "Operação confiável a um preço acessível",
+            "Qualidade de construção da Zebra",
+            "Suporte e serviço técnico da Zebra incluído"
+        ]
+    },
+    {
+        "id": "impressora-zebra-zt231",
+        "nome": "Impressora Industrial Zebra ZT231",
+        "descricaoCompleta": "A ZT231 está preparada para atender às suas aplicações de impressão industrial por transferência térmica e térmica direta de 4 polegadas. Com uma interface intuitiva e uma tela touch colorida grande, é fácil de usar e mostra o status em um relance.",
+        "imagem": "imagens/ZT231.jpg",
+        "caracteristicas": [
+            "Tipo de Impressão: Transferência Térmica e Térmica Direta",
+            "Largura de Impressão: 4 polegadas (Industrial)",
+            "Interface: Tela touch colorida grande e intuitiva",
+            "Manuseio de Mídia: Opcionais de manuseio de mídia e conectividade disponíveis em campo",
+            "Expansão: Possibilidade de adicionar impressão e codificação RFID (opcional)"
+        ]
+    },
+    {
+        "id": "leitor-codigo-barras",
+        "nome": "Leitor de Código de Barras",
+        "descricaoCompleta": "Leitor a laser de alta precisão e velocidade, projetado para otimizar o processo de checkout e gerenciamento de estoque. Ergonômico e fácil de usar, compatível com os principais sistemas de PDV.",
+        "imagem": "imagens/leitor-barras.webp",
+        "caracteristicas": [
+            "Leitura a laser rápida e precisa",
+            "Design ergonômico",
+            "Conexão USB Plug & Play",
+            "Suporta códigos 1D e 2D (se aplicável)"
+        ]
+    },
+    {
+        "id": "gaveta-dinheiro-automatica",
+        "nome": "Gaveta de Dinheiro Automática",
+        "descricaoCompleta": "Gaveta de dinheiro robusta e segura, com abertura automática via impressora ou manual. Oferece alta organização com divisórias ajustáveis para notas e moedas. Essencial para a segurança do seu caixa.",
+        "imagem": "imagens/psyduck.jpeg",
+        "caracteristicas": [
+            "Abertura automática e manual",
+            "Estrutura metálica de alta resistência",
+            "Divisórias ajustáveis",
+            "Fechadura de segurança (chave)"
+        ]
+    }
+]
